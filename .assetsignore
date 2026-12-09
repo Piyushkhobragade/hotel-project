@@ -1,0 +1,14 @@
+wrangler.jsonc
+wrangler.toml
+.assetsignore
+.gitignore
+.git
+.github
+.wrangler
+.dev.vars*
+README.md
+IMAGE-CREDITS.md
+*.zip
+node_modules
+package.json
+package-lock.json
