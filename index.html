@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turaskar Hotel · 24/7 Roadside Restaurant &amp; Dhaba in Kandri</title>
+  <meta name="description" content="Turaskar Hotel &amp; Restaurant &amp; Dhaba by the bus stop in Kandri on Ramtek Road (Tumsar → Kandri → Ramtek). Open 24/7 for chai, poha, samosa, vada, bhajiya, bread pakoda and veg &amp; non-veg dhaba meals.">
+  <meta property="og:title" content="Turaskar Hotel · 24/7 Dhaba in Kandri (Ramtek Road)">
+  <meta property="og:description" content="By the bus stop in Kandri between Tumsar and Ramtek. Open 24/7 for hot chai, nasta and veg &amp; non-veg dhaba meals.">
+  <meta property="og:type" content="restaurant">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Turaskar Hotel",
+    "alternateName": "Turaskar Hotel & Restaurant & Dhaba",
+    "telephone": "+917030036181",
+    "hasMap": "https://maps.google.com/?cid=16953317176999055284",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 21.3900477,
+      "longitude": 79.5506823
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "By the bus stop, Ramtek Road",
+      "addressLocality": "Kandri",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "servesCuisine": [
+      "Indian",
+      "Maharashtrian Nasta",
+      "Dhaba Meals"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Turaskar Hotel home">
+        <span class="brand-badge" aria-hidden="true">TH</span>
+        <span class="brand-text">
+          <span class="brand-title">Turaskar Hotel</span>
+          <span class="brand-sub">Kandri · Ramtek Road</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#route">Route</a>
+        <a href="#menu">Menu</a>
+        <a href="#bulk-orders">Bulk Orders</a>
+        <a href="#visit">Visit &amp; Contact</a>
+      </nav>
+
+      <div class="status-pill" aria-label="Open 24 hours, 7 days a week">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Open 24/7</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Opening Screen -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span>By the bus stop in Kandri</span>
+            <span class="divider" aria-hidden="true">|</span>
+            <span>Ramtek Road</span>
+          </div>
+
+          <h1>Turaskar Hotel</h1>
+          <p class="hero-hindi-sub" lang="hi">चाय · नास्ता · शाकाहारी व मांसाहारी ढाबा भोजन</p>
+
+          <p class="hero-lead">
+            Find us by the bus stop in Kandri, between Tumsar and Ramtek. We’re open around the clock for travellers and locals, with chai, nasta and veg and non-veg dhaba meals.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=21.3900477,79.5506823"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-directions
+            >
+              Get directions
+            </a>
+            <a class="btn btn-secondary" href="#menu">View menu</a>
+          </div>
+
+          <p class="hero-note">
+            Open 24 hours every day · Individual dishes vary by time — call <a href="tel:+917030036181" data-phone-link data-phone-text>+91 70300 36181</a> to check.
+          </p>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="hero-stage" id="hero-3d-stage" tabindex="0" aria-label="Interactive 3D food relief of cutting chai, poha and samosa. Drag to rotate or double-click to reset.">
+            <img
+              id="hero-fallback-img"
+              src="assets/images/hero-chai-nasta.webp"
+              alt="3D food visual of steaming Indian cutting chai on a white enamel saucer beside poha and samosa"
+              width="900"
+              height="675"
+            >
+            <canvas id="hero-webgl-canvas" aria-hidden="true"></canvas>
+            <button type="button" class="reset-3d-btn" id="reset-3d-btn" title="Reset 3D angle">Reset 3D</button>
+          </div>
+          <div class="hero-stage-caption">
+            <span>Interactive 3D Relief · Drag to rotate</span>
+            <span class="stage-pill">24/7 Highway Stop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Route and Landmark Schematic -->
+    <section class="route-section" id="route" aria-labelledby="route-heading">
+      <div class="container">
+        <div class="route-header">
+          <h2 class="route-title" id="route-heading">Highway Route Marker · Tumsar – Kandri – Ramtek Stretch</h2>
+          <p class="route-sub">Landmark: By the bus stop in Kandri (on the Nagpur–Balaghat travel corridor)</p>
+        </div>
+
+        <div class="route-track" role="region" aria-label="Schematic route from Tumsar through Kandri to Ramtek">
+          <div class="route-stop">
+            <span class="route-stop-name">Tumsar</span>
+            <span class="route-stop-meta">Route approach</span>
+          </div>
+
+          <div class="route-arrow" aria-hidden="true">→</div>
+
+          <div class="route-stop route-stop--active">
+            <span class="route-stop-name">Kandri · You stop here</span>
+            <span class="route-stop-meta">Turaskar Hotel · By the bus stop (Ramtek Road)</span>
+          </div>
+
+          <div class="route-arrow" aria-hidden="true">→</div>
+
+          <div class="route-stop">
+            <span class="route-stop-name">Ramtek</span>
+            <span class="route-stop-meta">Route onward</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Food and Menu -->
+    <section class="section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="menu-heading">Dhaba Menu Board</h2>
+            <span class="section-hindi" lang="hi">ताज़ा चाय, गरम नास्ता और भोजन</span>
+          </div>
+          <a class="btn btn-dark" href="tel:+917030036181" data-phone-link>
+            Call to check dish availability
+          </a>
+        </div>
+
+        <div class="menu-intro">
+          <span>
+            <strong>Open 24/7:</strong> The restaurant stays open round the clock. Dishes vary by time; prices shown below are sample dummy rates to confirm with the owner.
+          </span>
+          <a href="tel:+917030036181" data-phone-link data-phone-text>+91 70300 36181</a>
+        </div>
+
+        <div class="menu-board">
+          <!-- Category 1: Nasta -->
+          <article class="menu-column">
+            <div class="menu-column-header">
+              <h3>Nasta</h3>
+              <span lang="hi">नास्ता</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Poha</span>
+                  <span class="menu-item-note">Sample price: ₹30</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">पोहा</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Samosa</span>
+                  <span class="menu-item-note">Sample price: ₹20</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">समोसा</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Vada</span>
+                  <span class="menu-item-note">Sample price: ₹20</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">वड़ा</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Bhaje (Bhajiya)</span>
+                  <span class="menu-item-note">Sample price: ₹40</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">भजिया</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Bread Pakoda</span>
+                  <span class="menu-item-note">Sample price: ₹25</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">ब्रेड पकौड़ा</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Tea & Drinks -->
+          <article class="menu-column">
+            <div class="menu-column-header">
+              <h3>Tea &amp; Drinks</h3>
+              <span lang="hi">चाय और ठंडे पेय</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Tea</span>
+                  <span class="menu-item-note">Sample price: ₹15</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">चाय</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Coffee</span>
+                  <span class="menu-item-note">Sample price: ₹25</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">कॉफ़ी</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Cold Drinks</span>
+                  <span class="menu-item-note">Sample price: ₹20+</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">कोल्ड ड्रिंक्स</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Dhaba Meals -->
+          <article class="menu-column">
+            <div class="menu-column-header">
+              <h3>Dhaba Meals</h3>
+              <span lang="hi">ढाबा भोजन</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Vegetarian Meals</span>
+                  <span class="menu-item-note">Full veg dhaba meals · Sample: ₹120</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">शाकाहारी भोजन</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <span class="menu-item-en">Non-Vegetarian Meals</span>
+                  <span class="menu-item-note">Full non-veg dhaba meals · Sample: ₹160</span>
+                </div>
+                <span class="menu-item-hi" lang="hi">मांसाहारी भोजन</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Menu 3D Visuals -->
+        <div class="food-gallery">
+          <figure class="food-figure">
+            <img
+              src="assets/images/nasta-platter.webp"
+              alt="3D visual of samosas, batata vadas, bhajiya, bread pakoda and green chutney on a steel plate"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <figcaption>
+              <strong>Nasta Counter (<span lang="hi">नास्ता</span>):</strong> Poha, samosa, vada, bhajiya and bread pakoda. <em>(3D visual)</em>
+            </figcaption>
+          </figure>
+
+          <figure class="food-figure">
+            <img
+              src="assets/images/dhaba-meals.webp"
+              alt="3D visual of Indian dhaba thali with rotis, dal, curry bowls, rice and salad"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <figcaption>
+              <strong>Dhaba Meals (<span lang="hi">शाकाहारी व मांसाहारी भोजन</span>):</strong> Vegetarian and non-vegetarian meals on Ramtek Road. <em>(3D visual)</em>
+            </figcaption>
+          </figure>
+
+          <figure class="food-figure">
+            <img
+              src="assets/images/tea-drinks.webp"
+              alt="3D visual of hot masala chai and coffee beside chilled glass cold drink bottles"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <figcaption>
+              <strong>Tea &amp; Drinks (<span lang="hi">चाय और ठंडे पेय</span>):</strong> Hot tea, coffee and cold drinks. <em>(3D visual)</em>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Bulk Orders -->
+    <section class="section" id="bulk-orders" aria-labelledby="bulk-heading">
+      <div class="container">
+        <div class="bulk-box">
+          <div>
+            <h2 id="bulk-heading">Planning food for a group?</h2>
+            <p>
+              We prepare bulk food orders in advance according to your requirements. Call ahead with your preferred dishes, number of people, and required date or pickup time.
+            </p>
+            <ul class="bulk-checklist">
+              <li>Preferred dishes (nasta or veg / non-veg dhaba meals)</li>
+              <li>Number of people in your group</li>
+              <li>Required date and pickup time at Kandri</li>
+            </ul>
+            <p>
+              Dishes, quantity, timing and price are confirmed directly by the owner over the phone.
+            </p>
+          </div>
+
+          <div class="bulk-call-panel">
+            <span class="visit-label" style="color: #cfe0d7;">Owner Phone (Tap or Select)</span>
+            <span class="selectable-phone" data-phone-text>+91 70300 36181</span>
+            <a class="btn btn-primary" style="width: 100%;" href="tel:+917030036181" data-phone-link>
+              Call for bulk orders
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visit and Contact -->
+    <section class="section" id="visit" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="visit-heading">Visit &amp; Contact</h2>
+            <span class="section-hindi" lang="hi">पता और संपर्क</span>
+          </div>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card">
+            <ul class="visit-list">
+              <li>
+                <span class="visit-label">Business Name</span>
+                <span class="visit-value">Turaskar Hotel (Turaskar Hotel &amp; Restaurant &amp; Dhaba)</span>
+              </li>
+              <li>
+                <span class="visit-label">Location &amp; Landmark</span>
+                <span class="visit-value">By the bus stop in Kandri, on Ramtek Road (Tumsar → Kandri → Ramtek)</span>
+              </li>
+              <li>
+                <span class="visit-label">Opening Hours</span>
+                <span class="visit-value">Open 24/7 — Open 24 hours, every day of the week</span>
+              </li>
+              <li>
+                <span class="visit-label">Phone Number</span>
+                <span class="visit-value">
+                  <a href="tel:+917030036181" data-phone-link data-phone-text>+91 70300 36181</a>
+                </span>
+              </li>
+              <li>
+                <span class="visit-label">Coordinates</span>
+                <span class="visit-value">21.3900477, 79.5506823</span>
+              </li>
+            </ul>
+
+            <div class="visit-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=21.3900477,79.5506823"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-directions
+              >
+                Get directions
+              </a>
+              <a
+                class="btn btn-dark"
+                href="https://maps.google.com/?cid=16953317176999055284"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-maps-place
+              >
+                Open Google Maps listing
+              </a>
+              <a class="btn btn-dark" href="tel:+917030036181" data-phone-link>
+                Call now
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-card">
+            <h3 style="margin-top: 0; color: var(--green-deep);">Stopping on the Highway?</h3>
+            <p>
+              Whether you are travelling between <strong>Tumsar</strong> and <strong>Ramtek</strong> or passing through Kandri on the wider <strong>Nagpur–Balaghat</strong> journey, look for us right by the bus stop in Kandri.
+            </p>
+            <p>
+              Because individual dishes vary depending on the hour of the day or night, feel free to call before arriving if you are looking for a specific nasta item or full meal.
+            </p>
+            <p style="margin-bottom: 0; font-size: 0.9rem; color: var(--ink-muted);">
+              Zero external CDNs or map trackers are loaded on this page so it opens quickly even on low highway mobile signal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Turaskar Hotel</strong> · By the bus stop in Kandri, Ramtek Road · Open 24/7
+      </div>
+      <div>
+        3D food visuals are placeholder/illustrative visuals for initial launch and can be replaced anytime with real client photos. Prices shown are dummy estimates to be confirmed by the owner.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Quick-Action Bottom Bar -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a
+      class="btn btn-primary"
+      href="https://www.google.com/maps/dir/?api=1&amp;destination=21.3900477,79.5506823"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-directions
+    >
+      Directions
+    </a>
+    <a class="btn btn-secondary" href="tel:+917030036181" data-phone-link>
+      Call
+    </a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
