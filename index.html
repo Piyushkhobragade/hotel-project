@@ -9,6 +9,7 @@
   <meta property="og:description" content="By the bus stop in Kandri between Tumsar and Ramtek. Open 24/7 for hot chai, nasta and veg &amp; non-veg dhaba meals.">
   <meta property="og:type" content="restaurant">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="modulepreload" href="js/vendor/three.module.min.js">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -117,7 +118,12 @@
         </div>
 
         <div class="hero-visual-card">
-          <div class="hero-stage" id="hero-3d-stage" tabindex="0" aria-label="Interactive 3D food relief of cutting chai, poha and samosa. Drag to rotate or double-click to reset.">
+          <div class="hero-mode-bar" role="tablist" aria-label="Choose 3D dish view">
+            <button type="button" class="mode-pill is-active" data-3d-mode="platter" role="tab" aria-selected="true">Nasta &amp; Chai 3D</button>
+            <button type="button" class="mode-pill" data-3d-mode="chai" role="tab" aria-selected="false">Kulhad Chai</button>
+            <button type="button" class="mode-pill" data-3d-mode="thali" role="tab" aria-selected="false">Dhaba Thali</button>
+          </div>
+          <div class="hero-stage" id="hero-3d-stage" tabindex="0" aria-label="Interactive 3D scene of Turaskar Hotel chai, poha, samosa and dhaba thali. Drag to orbit 360 degrees, use arrow keys to rotate, or double-click to reset.">
             <img
               id="hero-fallback-img"
               src="assets/images/hero-chai-nasta.webp"
@@ -126,10 +132,26 @@
               height="675"
             >
             <canvas id="hero-webgl-canvas" aria-hidden="true"></canvas>
-            <button type="button" class="reset-3d-btn" id="reset-3d-btn" title="Reset 3D angle">Reset 3D</button>
+            <div class="stage-hud-top">
+              <span class="stage-hud-badge" id="stage-status-label">Real-Time 3D · Drag to orbit 360°</span>
+              <div class="stage-hud-actions">
+                <button type="button" class="hud-icon-btn" data-3d-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>
+                <button type="button" class="hud-icon-btn" data-3d-zoom="out" title="Zoom out" aria-label="Zoom out">−</button>
+                <button type="button" class="reset-3d-btn" id="reset-3d-btn" title="Reset 3D angle and mix">Reset 3D</button>
+              </div>
+            </div>
+          </div>
+          <div class="hero-drop-bar" aria-label="Drop 3D ingredients into your chai or plate">
+            <span class="drop-bar-label">Drop in 3D:</span>
+            <button type="button" class="drop-pill" data-3d-drop="elaichi">+ Elaichi</button>
+            <button type="button" class="drop-pill" data-3d-drop="adrak">+ Adrak</button>
+            <button type="button" class="drop-pill" data-3d-drop="kesar">+ Kesar</button>
+            <button type="button" class="drop-pill" data-3d-drop="sugar">+ Sugar</button>
+            <button type="button" class="drop-pill" data-3d-drop="milk">+ Milk</button>
+            <button type="button" class="drop-pill" data-3d-drop="vada">+ Vada</button>
           </div>
           <div class="hero-stage-caption">
-            <span>Interactive 3D Relief · Drag to rotate</span>
+            <span id="hero-mix-readout">Interactive 3D · Drag anywhere to orbit</span>
             <span class="stage-pill">24/7 Highway Stop</span>
           </div>
         </div>
@@ -301,6 +323,7 @@
             >
             <figcaption>
               <strong>Nasta Counter (<span lang="hi">नास्ता</span>):</strong> Poha, samosa, vada, bhajiya and bread pakoda. <em>(3D visual)</em>
+              <button type="button" class="inspect-3d-link" data-3d-jump="platter">Inspect in 3D ↑</button>
             </figcaption>
           </figure>
 
@@ -314,6 +337,7 @@
             >
             <figcaption>
               <strong>Dhaba Meals (<span lang="hi">शाकाहारी व मांसाहारी भोजन</span>):</strong> Vegetarian and non-vegetarian meals on Ramtek Road. <em>(3D visual)</em>
+              <button type="button" class="inspect-3d-link" data-3d-jump="thali">Inspect in 3D ↑</button>
             </figcaption>
           </figure>
 
@@ -327,6 +351,7 @@
             >
             <figcaption>
               <strong>Tea &amp; Drinks (<span lang="hi">चाय और ठंडे पेय</span>):</strong> Hot tea, coffee and cold drinks. <em>(3D visual)</em>
+              <button type="button" class="inspect-3d-link" data-3d-jump="chai">Inspect in 3D ↑</button>
             </figcaption>
           </figure>
         </div>
@@ -469,6 +494,6 @@
     </a>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
